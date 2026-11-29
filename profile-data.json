@@ -121,18 +121,21 @@
    "description": "Self-hosted hybrid file space for Linux and Android built in Rust. Smart LAN sync, BLAKE3-verified size-based offloading, on-demand video streaming, and multi-channel pairing.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-27T16:03:19Z",
+   "pushed_at": "2026-11-29T14:15:55Z",
    "monthly": {
     "2026-11": [
-     213,
-     71269,
-     10237
+     351,
+     108351,
+     13607
     ]
    },
    "languages": {
-    "Rust": 573564,
-    "Kotlin": 367713,
-    "Shell": 4119
+    "Rust": 846646,
+    "Kotlin": 372567,
+    "JavaScript": 108699,
+    "CSS": 16131,
+    "Shell": 4119,
+    "HTML": 1708
    }
   },
   {
@@ -403,12 +406,12 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-27T21:07:02Z",
+   "pushed_at": "2026-11-28T14:49:47Z",
    "monthly": {
     "2026-11": [
-     101,
-     13191,
-     2032
+     102,
+     13225,
+     2065
     ]
    },
    "languages": {
@@ -1081,7 +1084,7 @@
    "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-28T14:40:16Z",
+   "pushed_at": "2026-11-29T14:47:25Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1089,17 +1092,17 @@
      4633
     ],
     "2026-11": [
-     112,
-     204278,
-     3213
+     174,
+     283965,
+     4022
     ]
    },
    "languages": {
-    "Python": 18371596,
+    "Python": 18378535,
     "C++": 1623662,
-    "Cuda": 246800,
-    "Shell": 168640,
-    "Rust": 114301,
+    "Cuda": 248120,
+    "Shell": 178655,
+    "Rust": 166316,
     "CMake": 64495,
     "TeX": 34193,
     "HTML": 7731,
@@ -6379,7 +6382,7 @@
    "repo": "clearml/clearml",
    "kind": "issue",
    "role": "authored",
-   "state": "open",
+   "state": "closed",
    "created": "2022-03-23",
    "title": "pipeline_controller.py - file does not exist",
    "url": "https://github.com/clearml/clearml/issues/619"
