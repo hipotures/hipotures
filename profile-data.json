@@ -121,19 +121,19 @@
    "description": "Self-hosted hybrid file space for Linux and Android built in Rust. Smart LAN sync, BLAKE3-verified size-based offloading, on-demand video streaming, and multi-channel pairing.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-30T16:23:55Z",
+   "pushed_at": "2026-12-01T20:02:23Z",
    "monthly": {
     "2026-11": [
-     447,
-     127873,
-     17017
+     543,
+     156291,
+     19899
     ]
    },
    "languages": {
-    "Rust": 1011879,
-    "Kotlin": 451436,
-    "JavaScript": 165308,
-    "CSS": 19023,
+    "Rust": 1285865,
+    "Kotlin": 526528,
+    "JavaScript": 265004,
+    "CSS": 29286,
     "Shell": 4119,
     "HTML": 1839
    }
@@ -210,12 +210,12 @@
    "description": "Computer-assisted results on open problems in mathematics.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-30T15:32:40Z",
+   "pushed_at": "2026-12-01T09:12:55Z",
    "monthly": {
     "2026-11": [
-     127,
-     205995,
-     6600
+     139,
+     207147,
+     66200
     ]
    },
    "languages": {
@@ -224,7 +224,9 @@
     "TeX": 180757,
     "Cuda": 179573,
     "Python": 133751,
-    "C++": 72125
+    "C++": 72125,
+    "HTML": 679,
+    "Shell": 489
    }
   },
   {
@@ -418,12 +420,12 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-29T14:50:14Z",
+   "pushed_at": "2026-11-30T17:56:01Z",
    "monthly": {
     "2026-11": [
-     103,
-     13251,
-     2088
+     104,
+     13293,
+     2118
     ]
    },
    "languages": {
@@ -804,6 +806,27 @@
    }
   },
   {
+   "name": "machina-visualis",
+   "html_url": "https://github.com/hipotures/machina-visualis",
+   "description": null,
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-01T09:05:00Z",
+   "monthly": {
+    "2026-11": [
+     13,
+     194031,
+     66
+    ]
+   },
+   "languages": {
+    "HTML": 74612,
+    "JavaScript": 60642,
+    "CSS": 14891,
+    "Shell": 1547
+   }
+  },
+  {
    "name": "MathInvasion",
    "html_url": "https://github.com/hipotures/MathInvasion",
    "description": "Math Invasion: a Space Invaders and tower defense hybrid game prototype in TypeScript and Phaser 3.",
@@ -1096,7 +1119,7 @@
    "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-30T17:19:27Z",
+   "pushed_at": "2026-12-02T00:42:38Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1104,20 +1127,20 @@
      4633
     ],
     "2026-11": [
-     302,
-     324867,
-     4913
+     363,
+     351748,
+     5941
     ]
    },
    "languages": {
     "Python": 18378535,
     "C++": 1623662,
-    "Rust": 275827,
-    "Cuda": 262599,
-    "Shell": 206080,
+    "Rust": 357696,
+    "Cuda": 273925,
+    "Shell": 210113,
     "CMake": 64495,
     "TeX": 34193,
-    "HTML": 7731,
+    "HTML": 26454,
     "C": 5253
    }
   },
@@ -1346,6 +1369,26 @@
    "own_commits": true
   },
   {
+   "name": "subdicta",
+   "html_url": "https://github.com/hipotures/subdicta",
+   "description": "Android screenshots you can talk to: take a screenshot, dictate why, and get one file with the note, source app, time, place and on-screen text in its EXIF/XMP. Long (scrolling) screenshots and hand cropping.",
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-01T14:31:04Z",
+   "monthly": {
+    "2026-11": [
+     59,
+     16009,
+     1650
+    ]
+   },
+   "languages": {
+    "Kotlin": 145374,
+    "Rust": 59874,
+    "Shell": 2526
+   }
+  },
+  {
    "name": "tenerix",
    "html_url": "https://github.com/hipotures/tenerix",
    "description": "Alpine Linux and hardware investigation for the NETGEAR ReadyNAS RN426, replacing its end-of-life factory software.",
@@ -1516,7 +1559,7 @@
    "description": "Event-driven video batch compression tool with AV1, metadata preservation, and live dashboard.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-10T23:52:51Z",
+   "pushed_at": "2026-11-30T19:45:25Z",
    "monthly": {
     "2025-12": [
      51,
@@ -1574,13 +1617,13 @@
      860
     ],
     "2026-11": [
-     256,
-     109442,
-     118689
+     258,
+     109698,
+     118695
     ]
    },
    "languages": {
-    "Python": 1084893,
+    "Python": 1089934,
     "Shell": 7299,
     "Dockerfile": 6129
    }
