@@ -210,23 +210,23 @@
    "description": "Computer-assisted results on open problems in mathematics.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-01T09:12:55Z",
+   "pushed_at": "2026-12-02T20:32:59Z",
    "monthly": {
     "2026-11": [
-     139,
-     207147,
-     66200
+     167,
+     356471,
+     94598
     ]
    },
    "languages": {
-    "Rust": 691619,
-    "Lean": 623633,
-    "TeX": 180757,
-    "Cuda": 179573,
-    "Python": 133751,
+    "Rust": 1617925,
+    "Lean": 716275,
+    "Cuda": 271278,
+    "Python": 260122,
+    "TeX": 235336,
     "C++": 72125,
-    "HTML": 679,
-    "Shell": 489
+    "Shell": 5430,
+    "HTML": 679
    }
   },
   {
@@ -420,12 +420,12 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-30T17:56:01Z",
+   "pushed_at": "2026-12-02T00:49:04Z",
    "monthly": {
     "2026-11": [
-     104,
-     13293,
-     2118
+     105,
+     13410,
+     2188
     ]
    },
    "languages": {
@@ -438,7 +438,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-26T11:37:31Z",
+   "pushed_at": "2026-12-03T05:46:54Z",
    "monthly": {
     "2026-09": [
      81,
@@ -451,13 +451,13 @@
      241827
     ],
     "2026-11": [
-     314,
-     53326,
-     37757
+     324,
+     53434,
+     37805
     ]
    },
    "languages": {
-    "Rust": 4427300,
+    "Rust": 4428618,
     "Python": 506305,
     "JavaScript": 166794,
     "Shell": 44443,
@@ -811,19 +811,19 @@
    "description": null,
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-01T09:05:00Z",
+   "pushed_at": "2026-12-02T21:01:57Z",
    "monthly": {
     "2026-11": [
-     13,
-     194031,
-     66
+     18,
+     210582,
+     13182
     ]
    },
    "languages": {
-    "HTML": 74612,
-    "JavaScript": 60642,
-    "CSS": 14891,
-    "Shell": 1547
+    "JavaScript": 94394,
+    "HTML": 93078,
+    "CSS": 19910,
+    "Shell": 2133
    }
   },
   {
@@ -1119,7 +1119,7 @@
    "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-02T00:42:38Z",
+   "pushed_at": "2026-12-03T05:42:22Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1127,17 +1127,17 @@
      4633
     ],
     "2026-11": [
-     363,
-     351748,
-     5941
+     498,
+     451318,
+     13182
     ]
    },
    "languages": {
-    "Python": 18378535,
+    "Python": 18629796,
     "C++": 1623662,
-    "Rust": 357696,
-    "Cuda": 273925,
-    "Shell": 210113,
+    "Rust": 1056417,
+    "Shell": 289445,
+    "Cuda": 274894,
     "CMake": 64495,
     "TeX": 34193,
     "HTML": 26454,
