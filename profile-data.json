@@ -420,12 +420,12 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-03T05:59:44Z",
+   "pushed_at": "2026-12-04T06:41:03Z",
    "monthly": {
     "2026-11": [
-     106,
-     13451,
-     2229
+     107,
+     13472,
+     2250
     ]
    },
    "languages": {
@@ -457,7 +457,7 @@
     ]
    },
    "languages": {
-    "Rust": 4428618,
+    "Rust": 4428755,
     "Python": 506305,
     "JavaScript": 166794,
     "Shell": 44443,
@@ -820,9 +820,9 @@
     ]
    },
    "languages": {
-    "JavaScript": 94394,
-    "HTML": 93078,
-    "CSS": 19910,
+    "HTML": 118498,
+    "JavaScript": 94782,
+    "CSS": 21367,
     "Shell": 2133
    }
   },
@@ -1119,7 +1119,7 @@
    "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-04T06:34:04Z",
+   "pushed_at": "2026-12-05T12:10:42Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1127,17 +1127,17 @@
      4633
     ],
     "2026-11": [
-     581,
-     470709,
-     24054
+     764,
+     510756,
+     30899
     ]
    },
    "languages": {
-    "Python": 18648341,
+    "Python": 18714255,
     "C++": 1623662,
-    "Rust": 1056417,
-    "Shell": 377598,
-    "Cuda": 274894,
+    "Rust": 1084748,
+    "Shell": 603786,
+    "Cuda": 281750,
     "CMake": 64495,
     "TeX": 34193,
     "HTML": 26454,
