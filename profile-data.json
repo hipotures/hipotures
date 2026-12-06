@@ -420,12 +420,12 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-04T06:41:03Z",
+   "pushed_at": "2026-12-05T14:58:07Z",
    "monthly": {
     "2026-11": [
-     107,
-     13472,
-     2250
+     108,
+     13489,
+     2267
     ]
    },
    "languages": {
@@ -1119,7 +1119,7 @@
    "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-05T12:10:42Z",
+   "pushed_at": "2026-12-06T14:54:18Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1130,14 +1130,19 @@
      764,
      510756,
      30899
+    ],
+    "2026-12": [
+     98,
+     26072,
+     5847
     ]
    },
    "languages": {
-    "Python": 18714255,
+    "Python": 18797552,
     "C++": 1623662,
-    "Rust": 1084748,
-    "Shell": 603786,
-    "Cuda": 281750,
+    "Rust": 1135102,
+    "Shell": 665813,
+    "Cuda": 282240,
     "CMake": 64495,
     "TeX": 34193,
     "HTML": 26454,
@@ -1700,18 +1705,19 @@
   }
  ],
  "private": {
-  "count": 14,
+  "count": 15,
   "languages": {
    "Jupyter Notebook": 45680103,
-   "Python": 2920936,
+   "Python": 2992788,
    "Rust": 857769,
    "JavaScript": 503031,
    "Svelte": 430267,
+   "Julia": 226700,
    "Jinja": 205435,
    "HTML": 115284,
    "CSS": 96220,
    "TypeScript": 63266,
-   "Shell": 41748,
+   "Shell": 46241,
    "SCSS": 21151,
    "Makefile": 1463
   }

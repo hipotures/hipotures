@@ -4,7 +4,7 @@
 <table>
 <thead><tr><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th>Description</th><th>&nbsp;&nbsp;&nbsp;&nbsp;Activity&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="assets/strip-months.svg" width="118" height="8" alt="Jan to Dec"></th></tr></thead>
 <tbody>
-<tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Python · ~639k lines">&nbsp;<a href="https://github.com/hipotures/rad">rad</a></td><td>Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.</td><td><img src="assets/activity-rad-2026.svg" width="118" height="8" alt="Nov 2026" title="894 commits in 2026"></td></tr>
+<tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Python · ~645k lines">&nbsp;<a href="https://github.com/hipotures/rad">rad</a></td><td>Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.</td><td><img src="assets/activity-rad-2026.svg" width="118" height="8" alt="Dec 2026" title="992 commits in 2026"></td></tr>
 <tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Rust · ~147k lines">&nbsp;<a href="https://github.com/hipotures/homestack">homestack</a></td><td>Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services</td><td><img src="assets/activity-homestack-2026.svg" width="118" height="8" alt="Nov 2026" title="1474 commits in 2026"></td></tr>
 <tr><td><img src="assets/size-small.svg" width="10" height="10" alt="Small" title="JavaScript · ~3k lines">&nbsp;<a href="https://github.com/hipotures/machina-visualis">machina‑visualis</a></td><td></td><td><img src="assets/activity-machina-visualis-2026.svg" width="118" height="8" alt="Nov 2026" title="20 commits in 2026"></td></tr>
 <tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Rust + Lean + Cuda · ~84k lines">&nbsp;<a href="https://github.com/hipotures/conjectures">conjectures</a></td><td>Computer-assisted results on open problems in mathematics.</td><td><img src="assets/activity-conjectures-2026.svg" width="118" height="8" alt="Nov 2026" title="167 commits in 2026"></td></tr>
@@ -56,7 +56,7 @@
 </table>
 
 <sub><img src="assets/size-medium.svg" width="10" height="10" alt=""> code size in three shades · Activity: one row per year, one square per month, stronger colour means more commits, grey means archived.</sub><br>
-<sub>Plus 14 private repositories, ~144k lines of code.</sub>
+<sub>Plus 15 private repositories, ~152k lines of code.</sub>
 <!-- PROJECTS:END -->
 
 ## Modified Forks
