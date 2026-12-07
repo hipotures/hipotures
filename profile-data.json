@@ -205,31 +205,6 @@
    }
   },
   {
-   "name": "conjectures",
-   "html_url": "https://github.com/hipotures/conjectures",
-   "description": "Computer-assisted results on open problems in mathematics.",
-   "fork": false,
-   "archived": false,
-   "pushed_at": "2026-12-02T20:32:59Z",
-   "monthly": {
-    "2026-11": [
-     167,
-     356471,
-     94598
-    ]
-   },
-   "languages": {
-    "Rust": 1617925,
-    "Lean": 716275,
-    "Cuda": 271278,
-    "Python": 260122,
-    "TeX": 235336,
-    "C++": 72125,
-    "Shell": 5430,
-    "HTML": 679
-   }
-  },
-  {
    "name": "diophantasmagoria",
    "html_url": "https://github.com/hipotures/diophantasmagoria",
    "description": "Resumable C++23 searcher for integer solutions of y*z*(y+z) = G(x).",
@@ -420,12 +395,17 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-05T14:58:07Z",
+   "pushed_at": "2026-12-06T14:58:06Z",
    "monthly": {
     "2026-11": [
      108,
      13489,
      2267
+    ],
+    "2026-12": [
+     1,
+     21,
+     15
     ]
    },
    "languages": {
@@ -806,9 +786,39 @@
    }
   },
   {
+   "name": "machina-mundi",
+   "html_url": "https://github.com/hipotures/machina-mundi",
+   "description": "Computer-assisted results on open problems in mathematics.",
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-07T07:39:15Z",
+   "monthly": {
+    "2026-11": [
+     167,
+     356471,
+     94598
+    ],
+    "2026-12": [
+     7,
+     85451,
+     58
+    ]
+   },
+   "languages": {
+    "Rust": 1617925,
+    "Lean": 1079848,
+    "Python": 565537,
+    "TeX": 307924,
+    "Cuda": 271278,
+    "C++": 72125,
+    "Shell": 5430,
+    "HTML": 679
+   }
+  },
+  {
    "name": "machina-visualis",
    "html_url": "https://github.com/hipotures/machina-visualis",
-   "description": null,
+   "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
    "pushed_at": "2026-12-04T06:02:58Z",
@@ -1119,7 +1129,7 @@
    "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-06T14:54:18Z",
+   "pushed_at": "2026-12-06T21:59:47Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1132,17 +1142,17 @@
      30899
     ],
     "2026-12": [
-     98,
-     26072,
-     5847
+     161,
+     38218,
+     11841
     ]
    },
    "languages": {
     "Python": 18797552,
     "C++": 1623662,
-    "Rust": 1135102,
-    "Shell": 665813,
-    "Cuda": 282240,
+    "Rust": 1138927,
+    "Shell": 712790,
+    "Cuda": 287616,
     "CMake": 64495,
     "TeX": 34193,
     "HTML": 26454,
@@ -1708,16 +1718,16 @@
   "count": 15,
   "languages": {
    "Jupyter Notebook": 45680103,
-   "Python": 2992788,
+   "Python": 3422760,
    "Rust": 857769,
    "JavaScript": 503031,
    "Svelte": 430267,
-   "Julia": 226700,
+   "Julia": 270195,
    "Jinja": 205435,
    "HTML": 115284,
    "CSS": 96220,
    "TypeScript": 63266,
-   "Shell": 46241,
+   "Shell": 49379,
    "SCSS": 21151,
    "Makefile": 1463
   }
