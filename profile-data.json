@@ -395,7 +395,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-06T14:58:06Z",
+   "pushed_at": "2026-12-07T17:59:54Z",
    "monthly": {
     "2026-11": [
      108,
@@ -403,9 +403,9 @@
      2267
     ],
     "2026-12": [
-     1,
-     21,
-     15
+     2,
+     74,
+     58
     ]
    },
    "languages": {
@@ -1126,7 +1126,7 @@
   {
    "name": "rad",
    "html_url": "https://github.com/hipotures/rad",
-   "description": "Research archive for local LLM serving: Qwen benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
+   "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
    "pushed_at": "2026-12-06T21:59:47Z",
@@ -1316,16 +1316,21 @@
    "description": "Deterministic 4X space strategy simulation engine in Rust/WASM with a WebGPU/Canvas2D spectator UI and an HTTP/WebSocket + MCP arena server where LLM agents (Claude, Gemini, GPT) compete against built-in AI Governors.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-24T08:47:20Z",
+   "pushed_at": "2026-12-08T07:20:15Z",
    "monthly": {
     "2026-11": [
      169,
      73639,
      10081
+    ],
+    "2026-12": [
+     2,
+     364,
+     38
     ]
    },
    "languages": {
-    "Rust": 1042676,
+    "Rust": 1046986,
     "TypeScript": 503708,
     "HTML": 48590,
     "CSS": 42260,
@@ -1718,14 +1723,16 @@
   "count": 15,
   "languages": {
    "Jupyter Notebook": 45680103,
-   "Python": 3422760,
-   "Rust": 857769,
-   "JavaScript": 503031,
+   "Python": 3916753,
+   "Rust": 1513982,
+   "JavaScript": 534091,
    "Svelte": 430267,
+   "Lean": 361696,
    "Julia": 270195,
    "Jinja": 205435,
-   "HTML": 115284,
-   "CSS": 96220,
+   "HTML": 118416,
+   "CSS": 112786,
+   "TeX": 72588,
    "TypeScript": 63266,
    "Shell": 49379,
    "SCSS": 21151,
