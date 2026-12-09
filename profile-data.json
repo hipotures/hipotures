@@ -395,7 +395,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-07T17:59:54Z",
+   "pushed_at": "2026-12-08T17:30:29Z",
    "monthly": {
     "2026-11": [
      108,
@@ -403,9 +403,9 @@
      2267
     ],
     "2026-12": [
-     2,
-     74,
-     58
+     3,
+     97,
+     74
     ]
    },
    "languages": {
@@ -1129,7 +1129,7 @@
    "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-06T21:59:47Z",
+   "pushed_at": "2026-12-09T16:25:04Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1142,21 +1142,23 @@
      30899
     ],
     "2026-12": [
-     161,
-     38218,
-     11841
+     218,
+     85176,
+     14130
     ]
    },
    "languages": {
-    "Python": 18797552,
+    "Python": 18821857,
+    "Rust": 2035357,
     "C++": 1623662,
-    "Rust": 1138927,
-    "Shell": 712790,
-    "Cuda": 287616,
+    "Shell": 716889,
+    "Cuda": 399311,
     "CMake": 64495,
+    "JavaScript": 38793,
     "TeX": 34193,
-    "HTML": 26454,
-    "C": 5253
+    "HTML": 30041,
+    "CSS": 18389,
+    "C": 7730
    }
   },
   {
@@ -1724,13 +1726,13 @@
   "languages": {
    "Jupyter Notebook": 45680103,
    "Python": 3916753,
-   "Rust": 1513982,
-   "JavaScript": 534091,
+   "Rust": 1516116,
+   "JavaScript": 536073,
    "Svelte": 430267,
    "Lean": 361696,
    "Julia": 270195,
    "Jinja": 205435,
-   "HTML": 118416,
+   "HTML": 118556,
    "CSS": 112786,
    "TeX": 72588,
    "TypeScript": 63266,
