@@ -4,6 +4,7 @@
 <table>
 <thead><tr><th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th>Description</th><th>&nbsp;&nbsp;&nbsp;&nbsp;Activity&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="assets/strip-months.svg" width="118" height="8" alt="Jan to Dec"></th></tr></thead>
 <tbody>
+<tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Python + Rust + Lean · ~67k lines">&nbsp;<a href="https://github.com/hipotures/tensor-rank-lower-bounds">tensor‑rank‑lower‑bounds</a></td><td></td><td><img src="assets/activity-tensor-rank-lower-bounds-2026.svg" width="118" height="8" alt="Dec 2026" title="59 commits in 2026"></td></tr>
 <tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Python + Rust · ~677k lines">&nbsp;<a href="https://github.com/hipotures/rad">rad</a></td><td>Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.</td><td><img src="assets/activity-rad-2026.svg" width="118" height="8" alt="Dec 2026" title="1112 commits in 2026"></td></tr>
 <tr><td><img src="assets/size-large.svg" width="10" height="10" alt="Large" title="Rust + Lean + Python · ~103k lines">&nbsp;<a href="https://github.com/hipotures/machina-mundi">machina‑mundi</a></td><td>Computer-assisted results on open problems in mathematics.</td><td><img src="assets/activity-machina-mundi-2026.svg" width="118" height="8" alt="Dec 2026" title="174 commits in 2026"></td></tr>
 <tr><td><img src="assets/size-medium.svg" width="10" height="10" alt="Medium" title="Rust + TypeScript · ~45k lines">&nbsp;<a href="https://github.com/hipotures/sistars">sistars</a></td><td>Deterministic 4X space strategy simulation engine in Rust/WASM with a WebGPU/Canvas2D spectator UI and an HTTP/WebSocket + MCP arena server where LLM agents (Claude, Gemini, GPT) compete against built-in AI Governors.</td><td><img src="assets/activity-sistars-2026.svg" width="118" height="8" alt="Nov 2026" title="171 commits in 2026"></td></tr>
@@ -56,7 +57,7 @@
 </table>
 
 <sub><img src="assets/size-medium.svg" width="10" height="10" alt=""> code size in three shades · Activity: one row per year, one square per month, stronger colour means more commits, grey means archived.</sub><br>
-<sub>Plus 15 private repositories, ~210k lines of code.</sub>
+<sub>Plus 14 private repositories, ~144k lines of code.</sub>
 <!-- PROJECTS:END -->
 
 ## Modified Forks

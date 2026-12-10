@@ -395,7 +395,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-08T17:30:29Z",
+   "pushed_at": "2026-12-09T19:46:54Z",
    "monthly": {
     "2026-11": [
      108,
@@ -403,9 +403,9 @@
      2267
     ],
     "2026-12": [
-     3,
-     97,
-     74
+     4,
+     117,
+     92
     ]
    },
    "languages": {
@@ -1438,6 +1438,32 @@
    }
   },
   {
+   "name": "tensor-rank-lower-bounds",
+   "html_url": "https://github.com/hipotures/tensor-rank-lower-bounds",
+   "description": null,
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-10T00:51:38Z",
+   "monthly": {
+    "2026-12": [
+     59,
+     601187,
+     550348
+    ]
+   },
+   "languages": {
+    "Python": 1003814,
+    "Rust": 658347,
+    "Lean": 361696,
+    "Julia": 270195,
+    "TeX": 72588,
+    "JavaScript": 33042,
+    "CSS": 16566,
+    "Shell": 7631,
+    "HTML": 3272
+   }
+  },
+  {
    "name": "the-mechanics",
    "html_url": "https://github.com/hipotures/the-mechanics",
    "description": "Standalone CSS-only design system in a Sharp Retro-Tech style: ink-framed panels, IBM Plex Sans/Mono, Light/Dark/Coffee themes. Comes with a five-app playground, a component gallery and a Claude Code skill.",
@@ -1722,21 +1748,18 @@
   }
  ],
  "private": {
-  "count": 15,
+  "count": 14,
   "languages": {
    "Jupyter Notebook": 45680103,
-   "Python": 3916753,
-   "Rust": 1516116,
-   "JavaScript": 536073,
+   "Python": 2920936,
+   "Rust": 857769,
+   "JavaScript": 503031,
    "Svelte": 430267,
-   "Lean": 361696,
-   "Julia": 270195,
    "Jinja": 205435,
-   "HTML": 118556,
-   "CSS": 112786,
-   "TeX": 72588,
+   "HTML": 115284,
+   "CSS": 96220,
    "TypeScript": 63266,
-   "Shell": 49379,
+   "Shell": 41748,
    "SCSS": 21151,
    "Makefile": 1463
   }
