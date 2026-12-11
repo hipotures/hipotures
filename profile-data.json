@@ -395,7 +395,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-09T19:46:54Z",
+   "pushed_at": "2026-12-10T21:42:20Z",
    "monthly": {
     "2026-11": [
      108,
@@ -403,9 +403,9 @@
      2267
     ],
     "2026-12": [
-     4,
-     117,
-     92
+     5,
+     157,
+     107
     ]
    },
    "languages": {
@@ -821,12 +821,17 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-04T06:02:58Z",
+   "pushed_at": "2026-12-11T22:34:29Z",
    "monthly": {
     "2026-11": [
      20,
      210910,
      13194
+    ],
+    "2026-12": [
+     1,
+     7942,
+     1
     ]
    },
    "languages": {
@@ -1440,20 +1445,20 @@
   {
    "name": "tensor-rank-lower-bounds",
    "html_url": "https://github.com/hipotures/tensor-rank-lower-bounds",
-   "description": null,
+   "description": "Computational, SAT/LRAT-certified, and algebraic lower bounds on structured matrix multiplication tensors",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-10T00:51:38Z",
+   "pushed_at": "2026-12-11T21:20:38Z",
    "monthly": {
     "2026-12": [
-     59,
-     601187,
-     550348
+     76,
+     602578,
+     550445
     ]
    },
    "languages": {
-    "Python": 1003814,
-    "Rust": 658347,
+    "Python": 1030106,
+    "Rust": 697884,
     "Lean": 361696,
     "Julia": 270195,
     "TeX": 72588,
