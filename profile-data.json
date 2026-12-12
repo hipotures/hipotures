@@ -395,7 +395,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-10T21:42:20Z",
+   "pushed_at": "2026-12-11T22:43:25Z",
    "monthly": {
     "2026-11": [
      108,
@@ -403,9 +403,9 @@
      2267
     ],
     "2026-12": [
-     5,
-     157,
-     107
+     6,
+     177,
+     122
     ]
    },
    "languages": {
@@ -418,7 +418,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-04T06:33:30Z",
+   "pushed_at": "2026-12-12T20:43:25Z",
    "monthly": {
     "2026-09": [
      81,
@@ -434,10 +434,15 @@
      326,
      53438,
      37809
+    ],
+    "2026-12": [
+     3,
+     226,
+     84
     ]
    },
    "languages": {
-    "Rust": 4428755,
+    "Rust": 4432633,
     "Python": 506305,
     "JavaScript": 166794,
     "Shell": 44443,
@@ -453,12 +458,17 @@
    "description": "Portable service manifests for deploying third-party applications with HomeStack on Proxmox VE.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-22T21:48:04Z",
+   "pushed_at": "2026-12-12T15:02:29Z",
    "monthly": {
     "2026-11": [
      36,
      1655,
      81
+    ],
+    "2026-12": [
+     2,
+     42,
+     11
     ]
    },
    "languages": {}
@@ -821,7 +831,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-11T22:34:29Z",
+   "pushed_at": "2026-12-12T21:02:02Z",
    "monthly": {
     "2026-11": [
      20,
@@ -829,16 +839,18 @@
      13194
     ],
     "2026-12": [
-     1,
-     7942,
-     1
+     37,
+     16058,
+     1676
     ]
    },
    "languages": {
-    "HTML": 118498,
-    "JavaScript": 94782,
-    "CSS": 21367,
-    "Shell": 2133
+    "JavaScript": 144574,
+    "HTML": 129004,
+    "Rust": 79161,
+    "CSS": 24689,
+    "Shell": 24320,
+    "Dockerfile": 1502
    }
   },
   {
@@ -1246,7 +1258,7 @@
    "description": "Collection of small personal utility scripts organized by category",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-27T16:28:42Z",
+   "pushed_at": "2026-12-12T20:13:32Z",
    "monthly": {
     "2025-11": [
      68,
@@ -1307,12 +1319,17 @@
      108,
      90646,
      80727
+    ],
+    "2026-12": [
+     1,
+     5,
+     4
     ]
    },
    "languages": {
     "Python": 694434,
     "JavaScript": 160635,
-    "Luau": 100503,
+    "Luau": 100522,
     "Shell": 21187,
     "CSS": 1036
    }
@@ -1448,23 +1465,23 @@
    "description": "Computational, SAT/LRAT-certified, and algebraic lower bounds on structured matrix multiplication tensors",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-11T21:20:38Z",
+   "pushed_at": "2026-12-12T19:10:23Z",
    "monthly": {
     "2026-12": [
-     76,
-     602578,
-     550445
+     79,
+     602681,
+     550473
     ]
    },
    "languages": {
-    "Python": 1030106,
-    "Rust": 697884,
+    "Python": 1129990,
+    "Rust": 803345,
     "Lean": 361696,
     "Julia": 270195,
     "TeX": 72588,
-    "JavaScript": 33042,
+    "JavaScript": 33185,
     "CSS": 16566,
-    "Shell": 7631,
+    "Shell": 16242,
     "HTML": 3272
    }
   },
