@@ -121,18 +121,23 @@
    "description": "Self-hosted hybrid file space for Linux and Android built in Rust. Smart LAN sync, BLAKE3-verified size-based offloading, on-demand video streaming, and multi-channel pairing.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-01T20:02:23Z",
+   "pushed_at": "2026-12-13T19:30:46Z",
    "monthly": {
     "2026-11": [
      543,
      156291,
      19899
+    ],
+    "2026-12": [
+     5,
+     2091,
+     56
     ]
    },
    "languages": {
-    "Rust": 1285865,
-    "Kotlin": 526528,
-    "JavaScript": 265004,
+    "Rust": 1335310,
+    "Kotlin": 535995,
+    "JavaScript": 271734,
     "CSS": 29286,
     "Shell": 4119,
     "HTML": 1839
@@ -395,7 +400,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-11T22:43:25Z",
+   "pushed_at": "2026-12-12T21:22:17Z",
    "monthly": {
     "2026-11": [
      108,
@@ -403,9 +408,9 @@
      2267
     ],
     "2026-12": [
-     6,
-     177,
-     122
+     7,
+     228,
+     156
     ]
    },
    "languages": {
@@ -418,7 +423,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-12T20:43:25Z",
+   "pushed_at": "2026-12-13T17:13:50Z",
    "monthly": {
     "2026-09": [
      81,
@@ -436,13 +441,13 @@
      37809
     ],
     "2026-12": [
-     3,
-     226,
-     84
+     4,
+     757,
+     104
     ]
    },
    "languages": {
-    "Rust": 4432633,
+    "Rust": 4448283,
     "Python": 506305,
     "JavaScript": 166794,
     "Shell": 44443,
@@ -831,7 +836,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-12T21:02:02Z",
+   "pushed_at": "2026-12-13T09:07:32Z",
    "monthly": {
     "2026-11": [
      20,
@@ -839,17 +844,17 @@
      13194
     ],
     "2026-12": [
-     37,
-     16058,
-     1676
+     42,
+     16272,
+     1715
     ]
    },
    "languages": {
-    "JavaScript": 144574,
-    "HTML": 129004,
-    "Rust": 79161,
-    "CSS": 24689,
-    "Shell": 24320,
+    "JavaScript": 156256,
+    "HTML": 129333,
+    "Rust": 80319,
+    "Shell": 25272,
+    "CSS": 25237,
     "Dockerfile": 1502
    }
   },
@@ -1340,7 +1345,7 @@
    "description": "Deterministic 4X space strategy simulation engine in Rust/WASM with a WebGPU/Canvas2D spectator UI and an HTTP/WebSocket + MCP arena server where LLM agents (Claude, Gemini, GPT) compete against built-in AI Governors.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-08T07:20:15Z",
+   "pushed_at": "2026-12-13T20:21:22Z",
    "monthly": {
     "2026-11": [
      169,
@@ -1348,18 +1353,18 @@
      10081
     ],
     "2026-12": [
-     2,
-     364,
-     38
+     42,
+     9435,
+     1516
     ]
    },
    "languages": {
-    "Rust": 1046986,
-    "TypeScript": 503708,
-    "HTML": 48590,
-    "CSS": 42260,
+    "Rust": 1067217,
+    "TypeScript": 709038,
+    "CSS": 77681,
+    "HTML": 57890,
     "Python": 39735,
-    "Shell": 542
+    "Shell": 4307
    }
   },
   {
