@@ -121,7 +121,7 @@
    "description": "Self-hosted hybrid file space for Linux and Android built in Rust. Smart LAN sync, BLAKE3-verified size-based offloading, on-demand video streaming, and multi-channel pairing.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-13T19:30:46Z",
+   "pushed_at": "2026-12-14T02:44:30Z",
    "monthly": {
     "2026-11": [
      543,
@@ -129,16 +129,16 @@
      19899
     ],
     "2026-12": [
-     5,
-     2091,
-     56
+     18,
+     6445,
+     804
     ]
    },
    "languages": {
-    "Rust": 1335310,
-    "Kotlin": 535995,
-    "JavaScript": 271734,
-    "CSS": 29286,
+    "Rust": 1396798,
+    "Kotlin": 538405,
+    "JavaScript": 337855,
+    "CSS": 44436,
     "Shell": 4119,
     "HTML": 1839
    }
@@ -238,6 +238,29 @@
    "pushed_at": "2026-11-19T20:39:36Z",
    "upstream": "mrluker/exact-gpu-jpeg",
    "own_commits": false
+  },
+  {
+   "name": "flight-shadow",
+   "html_url": "https://github.com/hipotures/flight-shadow",
+   "description": "Immersive 3D, VR, and Mixed Reality visualization of live and historical air traffic through space and time.",
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-14T23:18:49Z",
+   "monthly": {
+    "2026-12": [
+     45,
+     102477,
+     14459
+    ]
+   },
+   "languages": {
+    "JavaScript": 487112,
+    "Rust": 435568,
+    "Python": 189370,
+    "HTML": 27913,
+    "CSS": 7159,
+    "Shell": 1490
+   }
   },
   {
    "name": "gallerydeluxe",
@@ -400,7 +423,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-12T21:22:17Z",
+   "pushed_at": "2026-12-13T20:42:22Z",
    "monthly": {
     "2026-11": [
      108,
@@ -408,9 +431,9 @@
      2267
     ],
     "2026-12": [
-     7,
-     228,
-     156
+     8,
+     270,
+     193
     ]
    },
    "languages": {
@@ -423,7 +446,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-13T17:13:50Z",
+   "pushed_at": "2026-12-14T12:59:11Z",
    "monthly": {
     "2026-09": [
      81,
@@ -441,19 +464,19 @@
      37809
     ],
     "2026-12": [
-     4,
-     757,
-     104
+     9,
+     826,
+     158
     ]
    },
    "languages": {
-    "Rust": 4448283,
-    "Python": 506305,
+    "Rust": 4449222,
+    "Python": 506531,
     "JavaScript": 166794,
     "Shell": 44443,
     "CSS": 30078,
     "HTML": 28204,
-    "Dockerfile": 11340,
+    "Dockerfile": 11386,
     "Go": 4537
    }
   },
@@ -1151,7 +1174,7 @@
    "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-09T16:25:04Z",
+   "pushed_at": "2026-12-14T14:48:49Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1164,13 +1187,13 @@
      30899
     ],
     "2026-12": [
-     218,
-     85176,
-     14130
+     220,
+     93476,
+     14133
     ]
    },
    "languages": {
-    "Python": 18821857,
+    "Python": 18961939,
     "Rust": 2035357,
     "C++": 1623662,
     "Shell": 716889,
@@ -1345,7 +1368,7 @@
    "description": "Deterministic 4X space strategy simulation engine in Rust/WASM with a WebGPU/Canvas2D spectator UI and an HTTP/WebSocket + MCP arena server where LLM agents (Claude, Gemini, GPT) compete against built-in AI Governors.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-13T20:21:22Z",
+   "pushed_at": "2026-12-14T02:46:35Z",
    "monthly": {
     "2026-11": [
      169,
@@ -1353,16 +1376,16 @@
      10081
     ],
     "2026-12": [
-     42,
-     9435,
-     1516
+     77,
+     16412,
+     2691
     ]
    },
    "languages": {
-    "Rust": 1067217,
-    "TypeScript": 709038,
-    "CSS": 77681,
-    "HTML": 57890,
+    "Rust": 1141834,
+    "TypeScript": 842717,
+    "CSS": 88018,
+    "HTML": 63445,
     "Python": 39735,
     "Shell": 4307
    }
@@ -1470,7 +1493,7 @@
    "description": "Computational, SAT/LRAT-certified, and algebraic lower bounds on structured matrix multiplication tensors",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-12T19:10:23Z",
+   "pushed_at": "2026-12-14T13:17:47Z",
    "monthly": {
     "2026-12": [
      79,
@@ -1480,13 +1503,13 @@
    },
    "languages": {
     "Python": 1129990,
-    "Rust": 803345,
+    "Rust": 825156,
     "Lean": 361696,
     "Julia": 270195,
     "TeX": 72588,
     "JavaScript": 33185,
+    "Shell": 17410,
     "CSS": 16566,
-    "Shell": 16242,
     "HTML": 3272
    }
   },
