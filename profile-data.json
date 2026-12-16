@@ -423,7 +423,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-15T00:01:03Z",
+   "pushed_at": "2026-12-16T01:47:50Z",
    "monthly": {
     "2026-11": [
      108,
@@ -431,9 +431,9 @@
      2267
     ],
     "2026-12": [
-     9,
-     337,
-     235
+     10,
+     382,
+     267
     ]
    },
    "languages": {
@@ -859,7 +859,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-13T09:07:32Z",
+   "pushed_at": "2026-12-16T16:23:48Z",
    "monthly": {
     "2026-11": [
      20,
@@ -867,9 +867,9 @@
      13194
     ],
     "2026-12": [
-     42,
-     16272,
-     1715
+     44,
+     17321,
+     2216
     ]
    },
    "languages": {
@@ -1174,7 +1174,7 @@
    "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-16T00:46:44Z",
+   "pushed_at": "2026-12-16T16:26:19Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1187,22 +1187,22 @@
      30899
     ],
     "2026-12": [
-     233,
-     107703,
-     14240
+     285,
+     126231,
+     16075
     ]
    },
    "languages": {
-    "Python": 18961939,
-    "Rust": 2464696,
+    "Python": 18962154,
+    "Rust": 2882983,
     "C++": 1623662,
-    "Shell": 716889,
-    "Cuda": 419418,
+    "Shell": 784035,
+    "Cuda": 446324,
     "CMake": 64495,
     "JavaScript": 38793,
+    "Lean": 38542,
     "TeX": 34193,
     "HTML": 30041,
-    "Lean": 19301,
     "CSS": 18389,
     "C": 7730
    }
