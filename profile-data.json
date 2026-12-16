@@ -245,20 +245,20 @@
    "description": "Immersive 3D, VR, and Mixed Reality visualization of live and historical air traffic through space and time.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-14T23:18:49Z",
+   "pushed_at": "2026-12-15T12:24:08Z",
    "monthly": {
     "2026-12": [
-     45,
-     102477,
-     14459
+     71,
+     104529,
+     14844
     ]
    },
    "languages": {
-    "JavaScript": 487112,
-    "Rust": 435568,
+    "JavaScript": 521960,
+    "Rust": 460000,
     "Python": 189370,
-    "HTML": 27913,
-    "CSS": 7159,
+    "HTML": 30649,
+    "CSS": 8112,
     "Shell": 1490
    }
   },
@@ -423,7 +423,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-13T20:42:22Z",
+   "pushed_at": "2026-12-15T00:01:03Z",
    "monthly": {
     "2026-11": [
      108,
@@ -431,9 +431,9 @@
      2267
     ],
     "2026-12": [
-     8,
-     270,
-     193
+     9,
+     337,
+     235
     ]
    },
    "languages": {
@@ -1174,7 +1174,7 @@
    "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-14T14:48:49Z",
+   "pushed_at": "2026-12-16T00:46:44Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1187,21 +1187,22 @@
      30899
     ],
     "2026-12": [
-     220,
-     93476,
-     14133
+     233,
+     107703,
+     14240
     ]
    },
    "languages": {
     "Python": 18961939,
-    "Rust": 2035357,
+    "Rust": 2464696,
     "C++": 1623662,
     "Shell": 716889,
-    "Cuda": 399311,
+    "Cuda": 419418,
     "CMake": 64495,
     "JavaScript": 38793,
     "TeX": 34193,
     "HTML": 30041,
+    "Lean": 19301,
     "CSS": 18389,
     "C": 7730
    }
@@ -1368,7 +1369,7 @@
    "description": "Deterministic 4X space strategy simulation engine in Rust/WASM with a WebGPU/Canvas2D spectator UI and an HTTP/WebSocket + MCP arena server where LLM agents (Claude, Gemini, GPT) compete against built-in AI Governors.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-14T02:46:35Z",
+   "pushed_at": "2026-12-15T23:19:57Z",
    "monthly": {
     "2026-11": [
      169,
@@ -1376,18 +1377,19 @@
      10081
     ],
     "2026-12": [
-     77,
-     16412,
-     2691
+     126,
+     89241,
+     5753
     ]
    },
    "languages": {
-    "Rust": 1141834,
-    "TypeScript": 842717,
-    "CSS": 88018,
-    "HTML": 63445,
-    "Python": 39735,
-    "Shell": 4307
+    "Rust": 1158746,
+    "TypeScript": 890168,
+    "Python": 171184,
+    "CSS": 88449,
+    "HTML": 65502,
+    "Shell": 4307,
+    "JavaScript": 4010
    }
   },
   {
@@ -1795,6 +1797,16 @@
     "Python": 71302,
     "HTML": 2752
    }
+  },
+  {
+   "name": "worldsmith",
+   "html_url": "https://github.com/hipotures/worldsmith",
+   "description": "Procedural planet generator in your browser (WebGL2): 101 kinds of world",
+   "fork": true,
+   "archived": false,
+   "pushed_at": "2026-12-15T23:19:54Z",
+   "upstream": "ovidiuvio/worldsmith",
+   "own_commits": true
   }
  ],
  "private": {
