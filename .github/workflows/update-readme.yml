@@ -17,6 +17,12 @@ jobs:
         env:
           # PROFILE_TOKEN (optional, read-only fine-grained PAT) also lets the private repository summary refresh
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - uses: astral-sh/setup-uv@v6
+      - run: |
+          gh auth setup-git
+          uv run --no-project --with matplotlib python lang_stats.py --owner "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
       - run: |
           test -z "$(git status --porcelain)" && exit 0
           git config user.name "github-actions[bot]"
