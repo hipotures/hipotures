@@ -55,6 +55,25 @@
    }
   },
   {
+   "name": "adaptive-tensor-search",
+   "html_url": "https://github.com/hipotures/adaptive-tensor-search",
+   "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-18T11:15:57Z",
+   "monthly": {
+    "2026-12": [
+     44,
+     41767,
+     390
+    ]
+   },
+   "languages": {
+    "Rust": 1000589,
+    "Cuda": 98904
+   }
+  },
+  {
    "name": "aideml",
    "html_url": "https://github.com/hipotures/aideml",
    "description": "Fork - AIDE: AI-Driven Exploration in the Space of Code. The machine Learning engineering agent that automates AI R&D.",
@@ -423,7 +442,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-16T16:32:12Z",
+   "pushed_at": "2026-12-17T12:09:54Z",
    "monthly": {
     "2026-11": [
      108,
@@ -431,9 +450,9 @@
      2267
     ],
     "2026-12": [
-     11,
-     401,
-     286
+     12,
+     422,
+     307
     ]
    },
    "languages": {
@@ -859,7 +878,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-16T21:32:01Z",
+   "pushed_at": "2026-12-17T23:47:21Z",
    "monthly": {
     "2026-11": [
      20,
@@ -867,17 +886,17 @@
      13194
     ],
     "2026-12": [
-     48,
-     17354,
-     2237
+     64,
+     20656,
+     3497
     ]
    },
    "languages": {
-    "JavaScript": 159064,
-    "HTML": 129333,
-    "Rust": 90245,
-    "Shell": 28831,
-    "CSS": 25484,
+    "JavaScript": 208384,
+    "HTML": 141594,
+    "Rust": 118899,
+    "Shell": 41124,
+    "CSS": 26280,
     "Dockerfile": 1502
    }
   },
@@ -1174,7 +1193,7 @@
    "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-17T09:06:05Z",
+   "pushed_at": "2026-12-18T11:35:10Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1187,16 +1206,16 @@
      30899
     ],
     "2026-12": [
-     352,
-     144645,
-     16858
+     371,
+     151415,
+     17090
     ]
    },
    "languages": {
-    "Python": 19020561,
+    "Python": 19086260,
     "Rust": 2900309,
     "C++": 1623662,
-    "Shell": 784035,
+    "Shell": 787068,
     "Cuda": 453096,
     "CMake": 64495,
     "JavaScript": 38793,
