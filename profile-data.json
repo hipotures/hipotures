@@ -63,34 +63,34 @@
    "pushed_at": "2026-12-20T19:34:29Z",
    "monthly": {
     "2026-12": [
-     44,
-     41767,
-     390
+     52,
+     51389,
+     3232
     ]
    },
    "languages": {
-    "Rust": 1000589,
-    "Cuda": 98904
+    "Rust": 1271489,
+    "Cuda": 107565
    }
   },
   {
    "name": "agent-angel",
    "html_url": "https://github.com/hipotures/agent-angel",
-   "description": null,
+   "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T00:24:31Z",
+   "pushed_at": "2026-12-21T12:30:39Z",
    "monthly": {
     "2026-12": [
-     78,
-     24914,
-     2570
+     80,
+     25069,
+     2650
     ]
    },
    "languages": {
-    "Rust": 312521,
+    "Rust": 315392,
     "JavaScript": 66015,
-    "HTML": 13261,
+    "HTML": 13253,
     "CSS": 7668,
     "Python": 4496,
     "Dockerfile": 491,
@@ -466,7 +466,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-18T15:13:24Z",
+   "pushed_at": "2026-12-21T09:05:42Z",
    "monthly": {
     "2026-11": [
      108,
@@ -474,13 +474,13 @@
      2267
     ],
     "2026-12": [
-     12,
-     422,
-     307
+     16,
+     627,
+     387
     ]
    },
    "languages": {
-    "Python": 51756
+    "Python": 54363
    }
   },
   {
@@ -489,7 +489,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-19T19:31:16Z",
+   "pushed_at": "2026-12-21T11:19:55Z",
    "monthly": {
     "2026-09": [
      81,
@@ -507,13 +507,13 @@
      37809
     ],
     "2026-12": [
-     9,
-     826,
-     158
+     11,
+     928,
+     187
     ]
    },
    "languages": {
-    "Rust": 4449222,
+    "Rust": 4452233,
     "Python": 506531,
     "JavaScript": 166794,
     "Shell": 44443,
@@ -902,7 +902,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T00:02:54Z",
+   "pushed_at": "2026-12-21T10:05:42Z",
    "monthly": {
     "2026-11": [
      20,
@@ -910,18 +910,16 @@
      13194
     ],
     "2026-12": [
-     64,
-     20656,
-     3497
+     73,
+     21553,
+     25761
     ]
    },
    "languages": {
-    "JavaScript": 208384,
-    "HTML": 141594,
-    "Rust": 118899,
-    "Shell": 41124,
-    "CSS": 26280,
-    "Dockerfile": 1502
+    "HTML": 118498,
+    "JavaScript": 97342,
+    "CSS": 21340,
+    "Shell": 2133
    }
   },
   {
@@ -1217,7 +1215,7 @@
    "description": "Research archive: pure & computational mathematics, and AI systems.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T08:07:27Z",
+   "pushed_at": "2026-12-21T10:18:42Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1230,24 +1228,24 @@
      30899
     ],
     "2026-12": [
-     371,
-     151415,
-     17090
+     452,
+     232329,
+     21071
     ]
    },
    "languages": {
-    "Python": 19086260,
-    "Rust": 2900309,
-    "C++": 1623662,
-    "Shell": 787068,
-    "Cuda": 453096,
+    "Python": 19219352,
+    "Rust": 3477429,
+    "C++": 2000161,
+    "Shell": 794817,
+    "Cuda": 461757,
+    "C": 161452,
+    "Lean": 81898,
     "CMake": 64495,
     "JavaScript": 38793,
-    "Lean": 38542,
     "TeX": 34193,
     "HTML": 30041,
-    "CSS": 18389,
-    "C": 7730
+    "CSS": 18389
    }
   },
   {
@@ -1801,18 +1799,26 @@
   {
    "name": "visualis",
    "html_url": "https://github.com/hipotures/visualis",
-   "description": null,
+   "description": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T09:02:12Z",
+   "pushed_at": "2026-12-21T12:52:54Z",
    "monthly": {
     "2026-12": [
-     1,
-     121,
-     0
+     9,
+     36617,
+     196
     ]
    },
-   "languages": {}
+   "languages": {
+    "JavaScript": 160416,
+    "Rust": 140688,
+    "Shell": 53600,
+    "HTML": 25374,
+    "CSS": 5757,
+    "Dockerfile": 1612,
+    "Makefile": 298
+   }
   },
   {
    "name": "vocatio",
