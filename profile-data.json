@@ -60,7 +60,7 @@
    "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-18T11:15:57Z",
+   "pushed_at": "2026-12-20T19:34:29Z",
    "monthly": {
     "2026-12": [
      44,
@@ -71,6 +71,30 @@
    "languages": {
     "Rust": 1000589,
     "Cuda": 98904
+   }
+  },
+  {
+   "name": "agent-angel",
+   "html_url": "https://github.com/hipotures/agent-angel",
+   "description": null,
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-21T00:24:31Z",
+   "monthly": {
+    "2026-12": [
+     78,
+     24914,
+     2570
+    ]
+   },
+   "languages": {
+    "Rust": 312521,
+    "JavaScript": 66015,
+    "HTML": 13261,
+    "CSS": 7668,
+    "Python": 4496,
+    "Dockerfile": 491,
+    "Makefile": 258
    }
   },
   {
@@ -442,7 +466,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-17T12:09:54Z",
+   "pushed_at": "2026-12-18T15:13:24Z",
    "monthly": {
     "2026-11": [
      108,
@@ -465,7 +489,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-14T12:59:11Z",
+   "pushed_at": "2026-12-19T19:31:16Z",
    "monthly": {
     "2026-09": [
      81,
@@ -878,7 +902,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-17T23:47:21Z",
+   "pushed_at": "2026-12-21T00:02:54Z",
    "monthly": {
     "2026-11": [
      20,
@@ -1190,10 +1214,10 @@
   {
    "name": "rad",
    "html_url": "https://github.com/hipotures/rad",
-   "description": "Research archive for local LLM serving: LLM benchmarks, hardware characterization, expert-residency experiments and launch scripts.",
+   "description": "Research archive: pure & computational mathematics, and AI systems.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-18T11:35:10Z",
+   "pushed_at": "2026-12-21T08:07:27Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1775,6 +1799,22 @@
    }
   },
   {
+   "name": "visualis",
+   "html_url": "https://github.com/hipotures/visualis",
+   "description": null,
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-21T09:02:12Z",
+   "monthly": {
+    "2026-12": [
+     1,
+     121,
+     0
+    ]
+   },
+   "languages": {}
+  },
+  {
    "name": "vocatio",
    "html_url": "https://github.com/hipotures/vocatio",
    "description": "CLI event media workflow focused on streams (photo, video) synchronization and set detection",
@@ -1846,6 +1886,15 @@
   }
  },
  "contributions": [
+  {
+   "repo": "gsidebottom/logic",
+   "kind": "issue",
+   "role": "authored",
+   "state": "open",
+   "created": "2026-12-20",
+   "title": "Ring-valid 51-addition witness (63 one-shot) for open class i12w219c23fg with Lean 4 proofs",
+   "url": "https://github.com/gsidebottom/logic/issues/1"
+  },
   {
    "repo": "rohanarun/riemann-hypothesis",
    "kind": "pr",

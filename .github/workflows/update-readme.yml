@@ -17,15 +17,22 @@ jobs:
         env:
           # PROFILE_TOKEN (optional, read-only fine-grained PAT) also lets the private repository summary refresh
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+      - name: Publish project list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test -z "$(git status --porcelain)" && exit 0
+          git add -A && git commit -m "Update profile README"
+          git push
       - uses: astral-sh/setup-uv@v6
       - run: |
           gh auth setup-git
           uv run --no-project --with matplotlib python lang_stats.py --owner "$GITHUB_REPOSITORY_OWNER"
         env:
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
-      - run: |
+      - name: Publish language charts
+        run: |
           test -z "$(git status --porcelain)" && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -m "Update profile README"
+          git add assets/languages-monthly.png assets/languages-monthly-dark.png
+          git commit -m "Update language charts"
           git push

@@ -9,7 +9,7 @@ Usage:
     python3 lang_stats.py --no-fetch           # reuse cached clones, skip git fetch
 
 Requires: gh (logged in), git, python3 with matplotlib.
-Clones are cached in ~/.cache/lang-stats/clones and updated on every run.
+Partial clones are cached in ~/.cache/lang-stats/partial-clones and updated on every run.
 Outputs: languages-monthly.png and languages-monthly-dark.png (transparent) in the output folder (default: assets/ next to this script, as the README
 expects) and the intermediate languages_monthly.csv in ~/.cache/lang-stats.
 """
@@ -24,7 +24,7 @@ import subprocess
 import sys
 
 CACHE = os.path.expanduser("~/.cache/lang-stats")
-CLONES = os.path.join(CACHE, "clones")
+CLONES = os.path.join(CACHE, "partial-clones")
 SINGLE_LANG_SHARE = 80  # % of "Other" a language needs to be named inside the bar
 DEFAULT_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 
@@ -63,8 +63,8 @@ THEMES = {
 }
 
 
-def run(cmd, cwd=None):
-    return subprocess.run(cmd, capture_output=True, text=True, cwd=cwd)
+def run(cmd, cwd=None, input=None):
+    return subprocess.run(cmd, capture_output=True, text=True, cwd=cwd, input=input)
 
 
 def die(msg):
@@ -80,7 +80,7 @@ def author_login():
 
 
 def list_repos(since, owner):
-    out = run(["gh", "repo", "list", owner, "--fork=false", "--limit", "500",
+    out = run(["gh", "repo", "list", owner, "--source", "--limit", "500",
                "--json", "nameWithOwner,pushedAt"])
     if out.returncode != 0:
         die("gh repo list failed: " + out.stderr.strip())
@@ -93,7 +93,7 @@ def sync_clone(full, fetch):
     name = full.split("/")[1]
     d = os.path.join(CLONES, name + ".git")
     if not os.path.isdir(d):
-        out = run(["git", "clone", "--bare", "--quiet", f"https://github.com/{full}.git", d])
+        out = run(["git", "clone", "--bare", "--filter=blob:none", "--quiet", f"https://github.com/{full}.git", d])
         if out.returncode != 0:
             return None, "clone failed: " + out.stderr.strip()[:200]
     elif fetch:
@@ -105,9 +105,38 @@ def sync_clone(full, fetch):
 
 def collect(d, since, today, author):
     """Yield (sha, month, path, added) for each non-merge commit by the author."""
-    out = run(["git", "-C", d, "log", "--all", "--no-merges", f"--since={since}T00:00:00",
-               f"--author={author}", "--numstat",
-               "--format=C%x09%H%x09%as"])
+    # Restrict diffs before Git loads file contents from the partial clone.
+    paths = [f":(glob,icase)**/*{ext}" for ext in EXT if ext not in DATA_EXT]
+    paths.extend(f":(exclude,glob)**/{directory}/**" for directory in (
+        "vendor", "node_modules", "dist", "build", "fixture", "fixtures", "campaign", "campaigns",
+        "result", "results", "data", "output", "outputs", "generated", "third_party", ".venv", "venv",
+    ))
+    paths.extend([":(exclude,glob)**/*.min.js", ":(exclude,glob)**/*-result/**", ":(exclude,glob)**/*-results/**"])
+    log = ["git", "-C", d, "log", "--all", "--no-merges", f"--since={since}T00:00:00",
+           f"--author={author}", "--full-history"]
+    # Fetch the changed code blobs in one batch instead of a network request per commit.
+    raw = run([*log, "--raw", "--no-renames", "--no-abbrev", "--format=", "--", *paths])
+    if raw.returncode != 0:
+        return None
+    blobs = set()
+    for line in raw.stdout.splitlines():
+        if line.startswith(":"):
+            old_mode, new_mode, old_blob, new_blob, _status = line.split("\t", 1)[0].split()
+            for mode, blob in ((old_mode[1:], old_blob), (new_mode, new_blob)):
+                if mode.startswith("100") or mode == "120000":
+                    blobs.add(blob)
+    if blobs:
+        checked = run(["git", "--no-lazy-fetch", "-C", d, "cat-file", "--batch-check"],
+                      input="\n".join(sorted(blobs)) + "\n")
+        if checked.returncode != 0:
+            return None
+        missing = [line.split()[0] for line in checked.stdout.splitlines() if line.endswith(" missing")]
+        if missing:
+            fetched = run(["git", "-C", d, "fetch", "--quiet", "--no-tags", "--no-write-fetch-head",
+                           "--filter=blob:none", "origin", "--stdin"], input="\n".join(missing) + "\n")
+            if fetched.returncode != 0:
+                return None
+    out = run([*log, "--numstat", "--format=C%x09%H%x09%as", "--", *paths])
     if out.returncode != 0:
         return None
     seen, cur, cur_month = set(), None, None
