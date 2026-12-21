@@ -5,6 +5,8 @@
     "identity": "https://gitlab.gnome.org/YaLTeR/identity"
   },
   "descriptions": {
+    "agent-angel": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agents.",
+    "visualis": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives.",
     "identity": "Image rotation, playback speed control and a path recording mode exporting clicked pixel coordinates as JSON.",
     "aideml": "Heavily reworked for Kaggle Playground: research-generated root hypotheses, AutoGluon preprocessing and reruns, code-ahead execution queue, TUI and web dashboard of the solution tree, submission blender and Telegram notifications."
   },
