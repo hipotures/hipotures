@@ -60,17 +60,17 @@
    "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-22T12:52:50Z",
+   "pushed_at": "2026-12-23T12:40:27Z",
    "monthly": {
     "2026-12": [
-     65,
-     68170,
-     3706
+     103,
+     130968,
+     13701
     ]
    },
    "languages": {
-    "Rust": 1547297,
-    "Cuda": 107565
+    "Rust": 1697935,
+    "Cuda": 115124
    }
   },
   {
@@ -79,20 +79,21 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T12:30:39Z",
+   "pushed_at": "2026-12-22T17:44:42Z",
    "monthly": {
     "2026-12": [
-     80,
-     25069,
-     2650
+     81,
+     25120,
+     2664
     ]
    },
    "languages": {
-    "Rust": 315392,
+    "Rust": 315431,
     "JavaScript": 66015,
-    "HTML": 13253,
-    "CSS": 7668,
+    "HTML": 13113,
+    "CSS": 7753,
     "Python": 4496,
+    "Shell": 1007,
     "Dockerfile": 491,
     "Makefile": 258
    }
@@ -466,7 +467,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T13:54:44Z",
+   "pushed_at": "2026-12-22T13:16:10Z",
    "monthly": {
     "2026-11": [
      108,
@@ -474,9 +475,9 @@
      2267
     ],
     "2026-12": [
-     17,
-     691,
-     445
+     18,
+     727,
+     472
     ]
    },
    "languages": {
@@ -489,7 +490,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T11:19:55Z",
+   "pushed_at": "2026-12-22T18:11:05Z",
    "monthly": {
     "2026-09": [
      81,
@@ -507,19 +508,19 @@
      37809
     ],
     "2026-12": [
-     11,
-     928,
-     187
+     14,
+     1025,
+     208
     ]
    },
    "languages": {
-    "Rust": 4452233,
+    "Rust": 4452800,
     "Python": 506531,
-    "JavaScript": 166794,
-    "Shell": 44443,
-    "CSS": 30078,
-    "HTML": 28204,
-    "Dockerfile": 11386,
+    "JavaScript": 166929,
+    "Shell": 45450,
+    "CSS": 30447,
+    "HTML": 28535,
+    "Dockerfile": 11285,
     "Go": 4537
    }
   },
@@ -902,7 +903,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-22T11:22:07Z",
+   "pushed_at": "2026-12-23T09:33:30Z",
    "monthly": {
     "2026-11": [
      20,
@@ -910,16 +911,16 @@
      13194
     ],
     "2026-12": [
-     76,
-     22067,
-     25786
+     84,
+     22826,
+     26005
     ]
    },
    "languages": {
-    "HTML": 126683,
-    "JavaScript": 113255,
-    "CSS": 22014,
-    "Shell": 2139
+    "JavaScript": 131923,
+    "HTML": 129210,
+    "CSS": 25574,
+    "Shell": 3146
    }
   },
   {
@@ -1269,6 +1270,24 @@
    "own_commits": false
   },
   {
+   "name": "recta",
+   "html_url": "https://github.com/hipotures/recta",
+   "description": null,
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-23T12:10:38Z",
+   "monthly": {
+    "2026-12": [
+     14,
+     15377,
+     697
+    ]
+   },
+   "languages": {
+    "Rust": 515130
+   }
+  },
+  {
    "name": "remodex",
    "html_url": "https://github.com/hipotures/remodex",
    "description": "Remote codex",
@@ -1562,20 +1581,26 @@
    "description": "Standalone CSS-only design system in a Sharp Retro-Tech style: ink-framed panels, IBM Plex Sans/Mono, Light/Dark/Coffee themes. Comes with a five-app playground, a component gallery and a Claude Code skill.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-24T18:48:37Z",
+   "pushed_at": "2026-12-22T21:47:17Z",
    "monthly": {
     "2026-11": [
      96,
      20098,
      2267
+    ],
+    "2026-12": [
+     4,
+     207,
+     11
     ]
    },
    "languages": {
-    "JavaScript": 284887,
-    "CSS": 165880,
+    "JavaScript": 288825,
+    "CSS": 166690,
     "Kotlin": 21571,
-    "HTML": 12222,
-    "Shell": 10303
+    "HTML": 11998,
+    "Shell": 11310,
+    "Makefile": 718
    }
   },
   {
@@ -1802,20 +1827,20 @@
    "description": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-21T12:52:54Z",
+   "pushed_at": "2026-12-22T17:52:26Z",
    "monthly": {
     "2026-12": [
-     9,
-     36617,
-     196
+     10,
+     36665,
+     202
     ]
    },
    "languages": {
-    "JavaScript": 160416,
-    "Rust": 140688,
-    "Shell": 53600,
+    "JavaScript": 160374,
+    "Rust": 140881,
+    "Shell": 54758,
     "HTML": 25374,
-    "CSS": 5757,
+    "CSS": 5830,
     "Dockerfile": 1612,
     "Makefile": 298
    }
