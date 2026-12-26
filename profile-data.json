@@ -79,16 +79,16 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-22T17:44:42Z",
+   "pushed_at": "2026-12-26T10:56:47Z",
    "monthly": {
     "2026-12": [
-     81,
-     25120,
-     2664
+     84,
+     25420,
+     2687
     ]
    },
    "languages": {
-    "Rust": 315431,
+    "Rust": 325861,
     "JavaScript": 66015,
     "HTML": 13113,
     "CSS": 7753,
@@ -117,6 +117,22 @@
    "pushed_at": "2026-11-23T07:31:07Z",
    "upstream": "rohanarun/alpoge-rh-replay",
    "own_commits": false
+  },
+  {
+   "name": "anatomia-virtualis",
+   "html_url": "https://github.com/hipotures/anatomia-virtualis",
+   "description": null,
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-26T11:43:14Z",
+   "monthly": {
+    "2026-12": [
+     1,
+     121,
+     0
+    ]
+   },
+   "languages": {}
   },
   {
    "name": "asquerix",
@@ -467,7 +483,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-24T13:00:54Z",
+   "pushed_at": "2026-12-25T12:54:09Z",
    "monthly": {
     "2026-11": [
      108,
@@ -475,9 +491,9 @@
      2267
     ],
     "2026-12": [
-     20,
-     832,
-     550
+     21,
+     858,
+     556
     ]
    },
    "languages": {
@@ -1114,16 +1130,16 @@
    "description": null,
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-24T23:54:41Z",
+   "pushed_at": "2026-12-26T09:54:11Z",
    "monthly": {
     "2026-12": [
-     3,
-     8010,
-     127
+     33,
+     86387,
+     2097
     ]
    },
    "languages": {
-    "Rust": 263287
+    "Rust": 821415
    }
   },
   {
@@ -1293,16 +1309,18 @@
    "description": "A standalone, single-binary, pure-Rust successor to PLinOpt for exact linear straight-line program (SLP) synthesis, alternative-basis (CoB) optimization, Tellegen transposition, register compaction, and deterministic verification.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-23T18:21:04Z",
+   "pushed_at": "2026-12-26T09:54:05Z",
    "monthly": {
     "2026-12": [
-     15,
-     17392,
-     966
+     63,
+     55441,
+     3600
     ]
    },
    "languages": {
-    "Rust": 586804
+    "Rust": 1485558,
+    "Shell": 14792,
+    "Python": 9014
    }
   },
   {
