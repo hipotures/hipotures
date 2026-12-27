@@ -79,16 +79,16 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T10:56:47Z",
+   "pushed_at": "2026-12-26T20:37:34Z",
    "monthly": {
     "2026-12": [
-     84,
-     25420,
-     2687
+     85,
+     25583,
+     2698
     ]
    },
    "languages": {
-    "Rust": 325861,
+    "Rust": 332211,
     "JavaScript": 66015,
     "HTML": 13113,
     "CSS": 7753,
@@ -121,18 +121,26 @@
   {
    "name": "anatomia-virtualis",
    "html_url": "https://github.com/hipotures/anatomia-virtualis",
-   "description": null,
+   "description": "Open-source 3D human anatomy atlas & dissection tool for Desktop, VR, and Mixed Reality (Meta Quest 3). Rust + WebXR (A-Frame/Three.js), TA2 (LA/EN/PL), clipping planes & 3D pin quizzes.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T11:43:14Z",
+   "pushed_at": "2026-12-27T11:24:35Z",
    "monthly": {
     "2026-12": [
-     1,
-     121,
-     0
+     38,
+     45115,
+     2595
     ]
    },
-   "languages": {}
+   "languages": {
+    "JavaScript": 768334,
+    "Rust": 231002,
+    "HTML": 26964,
+    "Python": 17211,
+    "Shell": 10203,
+    "CSS": 9736,
+    "Dockerfile": 1986
+   }
   },
   {
    "name": "asquerix",
@@ -298,6 +306,24 @@
    "pushed_at": "2026-11-19T20:39:36Z",
    "upstream": "mrluker/exact-gpu-jpeg",
    "own_commits": false
+  },
+  {
+   "name": "filum",
+   "html_url": "https://github.com/hipotures/filum",
+   "description": "Pure-Rust sorting-network synthesis and verification engine combining bit-sliced 2^N 0-1 checking, incremental SAT-LNS/CEGAR via nodus, Knuth suffix-orbit search, 4D MAP-Elites, and CCD-aware scheduling.",
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2026-12-27T01:53:58Z",
+   "monthly": {
+    "2026-12": [
+     28,
+     31300,
+     1700
+    ]
+   },
+   "languages": {
+    "Rust": 965200
+   }
   },
   {
    "name": "flight-shadow",
@@ -483,7 +509,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-25T12:54:09Z",
+   "pushed_at": "2026-12-26T12:12:14Z",
    "monthly": {
     "2026-11": [
      108,
@@ -491,9 +517,9 @@
      2267
     ],
     "2026-12": [
-     21,
-     858,
-     556
+     22,
+     902,
+     580
     ]
    },
    "languages": {
@@ -1127,19 +1153,19 @@
   {
    "name": "nodus",
    "html_url": "https://github.com/hipotures/nodus",
-   "description": null,
+   "description": "Pure-Rust CDCL SAT solver featuring parallel portfolio search, inprocessing (BVE, congruence, transitive reduction, SAT-sweeping), XOR Gaussian elimination, dynamic symmetry breaking, and externally verifiable LRAT proofs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T09:54:11Z",
+   "pushed_at": "2026-12-26T14:23:43Z",
    "monthly": {
     "2026-12": [
-     33,
-     86387,
-     2097
+     40,
+     91097,
+     2225
     ]
    },
    "languages": {
-    "Rust": 821415
+    "Rust": 983885
    }
   },
   {
@@ -1306,19 +1332,19 @@
   {
    "name": "recta",
    "html_url": "https://github.com/hipotures/recta",
-   "description": "A standalone, single-binary, pure-Rust successor to PLinOpt for exact linear straight-line program (SLP) synthesis, alternative-basis (CoB) optimization, Tellegen transposition, register compaction, and deterministic verification.",
+   "description": "Pure-Rust matrix multiplication tensor decomposition and additive-complexity reduction engine featuring Change-of-Basis (CoB) search, SAT-LNS optimization, F2 catalog scanning, and exact algebraic verification.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T09:54:05Z",
+   "pushed_at": "2026-12-26T15:56:55Z",
    "monthly": {
     "2026-12": [
-     63,
-     55441,
-     3600
+     83,
+     63306,
+     3743
     ]
    },
    "languages": {
-    "Rust": 1485558,
+    "Rust": 1613569,
     "Shell": 14792,
     "Python": 9014
    }
@@ -1863,22 +1889,22 @@
    "description": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-22T17:52:26Z",
+   "pushed_at": "2026-12-26T21:33:02Z",
    "monthly": {
     "2026-12": [
-     10,
-     36665,
-     202
+     31,
+     40084,
+     475
     ]
    },
    "languages": {
-    "JavaScript": 160374,
-    "Rust": 140881,
-    "Shell": 54758,
+    "Rust": 231618,
+    "JavaScript": 175797,
+    "Shell": 59825,
     "HTML": 25374,
     "CSS": 5830,
-    "Dockerfile": 1612,
-    "Makefile": 298
+    "Makefile": 2627,
+    "Dockerfile": 1612
    }
   },
   {
