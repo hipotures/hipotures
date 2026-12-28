@@ -60,17 +60,17 @@
    "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-24T12:06:05Z",
+   "pushed_at": "2026-12-28T03:37:47Z",
    "monthly": {
     "2026-12": [
-     106,
-     133352,
-     13726
+     112,
+     145952,
+     15854
     ]
    },
    "languages": {
-    "Rust": 1697935,
-    "Cuda": 115124
+    "Rust": 1751294,
+    "Cuda": 137939
    }
   },
   {
@@ -79,23 +79,23 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T20:37:34Z",
+   "pushed_at": "2026-12-28T13:02:46Z",
    "monthly": {
     "2026-12": [
-     85,
-     25583,
-     2698
+     96,
+     27818,
+     2871
     ]
    },
    "languages": {
-    "Rust": 332211,
-    "JavaScript": 66015,
-    "HTML": 13113,
-    "CSS": 7753,
+    "Rust": 401861,
+    "JavaScript": 70104,
+    "HTML": 13387,
+    "CSS": 7871,
     "Python": 4496,
-    "Shell": 1007,
+    "Shell": 3306,
     "Dockerfile": 491,
-    "Makefile": 258
+    "Makefile": 309
    }
   },
   {
@@ -124,22 +124,22 @@
    "description": "Open-source 3D human anatomy atlas & dissection tool for Desktop, VR, and Mixed Reality (Meta Quest 3). Rust + WebXR (A-Frame/Three.js), TA2 (LA/EN/PL), clipping planes & 3D pin quizzes.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T11:24:35Z",
+   "pushed_at": "2026-12-28T00:57:13Z",
    "monthly": {
     "2026-12": [
-     38,
-     45115,
-     2595
+     46,
+     53241,
+     2871
     ]
    },
    "languages": {
-    "JavaScript": 768334,
-    "Rust": 231002,
-    "HTML": 26964,
+    "JavaScript": 952293,
+    "Rust": 258432,
+    "HTML": 40835,
+    "CSS": 34938,
     "Python": 17211,
     "Shell": 10203,
-    "CSS": 9736,
-    "Dockerfile": 1986
+    "Dockerfile": 2072
    }
   },
   {
@@ -313,16 +313,17 @@
    "description": "Pure-Rust sorting-network synthesis and verification engine combining bit-sliced 2^N 0-1 checking, incremental SAT-LNS/CEGAR via nodus, Knuth suffix-orbit search, 4D MAP-Elites, and CCD-aware scheduling.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T01:53:58Z",
+   "pushed_at": "2026-12-27T13:16:15Z",
    "monthly": {
     "2026-12": [
-     28,
-     31300,
-     1700
+     33,
+     33643,
+     1795
     ]
    },
    "languages": {
-    "Rust": 965200
+    "Rust": 998586,
+    "Python": 4806
    }
   },
   {
@@ -509,7 +510,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T12:12:14Z",
+   "pushed_at": "2026-12-27T12:26:02Z",
    "monthly": {
     "2026-11": [
      108,
@@ -517,9 +518,9 @@
      2267
     ],
     "2026-12": [
-     22,
-     902,
-     580
+     23,
+     972,
+     622
     ]
    },
    "languages": {
@@ -915,7 +916,7 @@
    "description": "Computer-assisted results on open problems in mathematics.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-07T07:39:15Z",
+   "pushed_at": "2026-12-27T19:30:07Z",
    "monthly": {
     "2026-11": [
      167,
@@ -923,14 +924,14 @@
      94598
     ],
     "2026-12": [
-     7,
-     85451,
-     58
+     9,
+     85981,
+     64
     ]
    },
    "languages": {
     "Rust": 1617925,
-    "Lean": 1079848,
+    "Lean": 1099969,
     "Python": 565537,
     "TeX": 307924,
     "Cuda": 271278,
@@ -945,7 +946,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-24T12:12:22Z",
+   "pushed_at": "2026-12-27T19:11:58Z",
    "monthly": {
     "2026-11": [
      20,
@@ -953,13 +954,13 @@
      13194
     ],
     "2026-12": [
-     86,
-     22851,
-     26019
+     87,
+     22872,
+     26028
     ]
    },
    "languages": {
-    "JavaScript": 132309,
+    "JavaScript": 132939,
     "HTML": 129218,
     "CSS": 25574,
     "Shell": 3146
@@ -1156,16 +1157,16 @@
    "description": "Pure-Rust CDCL SAT solver featuring parallel portfolio search, inprocessing (BVE, congruence, transitive reduction, SAT-sweeping), XOR Gaussian elimination, dynamic symmetry breaking, and externally verifiable LRAT proofs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T14:23:43Z",
+   "pushed_at": "2026-12-27T23:07:00Z",
    "monthly": {
     "2026-12": [
-     40,
-     91097,
-     2225
+     43,
+     94974,
+     2671
     ]
    },
    "languages": {
-    "Rust": 983885
+    "Rust": 1119747
    }
   },
   {
@@ -1276,7 +1277,7 @@
    "description": "Research archive: pure & computational mathematics, and AI systems.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-22T09:36:49Z",
+   "pushed_at": "2026-12-27T19:09:30Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1289,13 +1290,13 @@
      30899
     ],
     "2026-12": [
-     539,
-     330321,
-     25676
+     540,
+     330572,
+     25764
     ]
    },
    "languages": {
-    "Python": 19410234,
+    "Python": 19410797,
     "Rust": 3477429,
     "C++": 2000161,
     "Shell": 794817,
@@ -1335,16 +1336,16 @@
    "description": "Pure-Rust matrix multiplication tensor decomposition and additive-complexity reduction engine featuring Change-of-Basis (CoB) search, SAT-LNS optimization, F2 catalog scanning, and exact algebraic verification.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T15:56:55Z",
+   "pushed_at": "2026-12-27T19:06:18Z",
    "monthly": {
     "2026-12": [
-     83,
-     63306,
-     3743
+     99,
+     68766,
+     3930
     ]
    },
    "languages": {
-    "Rust": 1613569,
+    "Rust": 1747221,
     "Shell": 14792,
     "Python": 9014
    }
@@ -1617,24 +1618,21 @@
    "description": "Computational, SAT/LRAT-certified, and algebraic lower bounds on structured matrix multiplication tensors",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-14T13:17:47Z",
+   "pushed_at": "2026-12-28T15:08:29Z",
    "monthly": {
     "2026-12": [
-     79,
-     602681,
-     550473
+     94,
+     645870,
+     564134
     ]
    },
    "languages": {
-    "Python": 1129990,
-    "Rust": 825156,
-    "Lean": 361696,
+    "Rust": 1344516,
+    "Python": 1220326,
+    "Lean": 454370,
     "Julia": 270195,
     "TeX": 72588,
-    "JavaScript": 33185,
-    "Shell": 17410,
-    "CSS": 16566,
-    "HTML": 3272
+    "Shell": 19030
    }
   },
   {
@@ -1889,21 +1887,21 @@
    "description": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-26T21:33:02Z",
+   "pushed_at": "2026-12-28T12:35:31Z",
    "monthly": {
     "2026-12": [
-     31,
-     40084,
-     475
+     41,
+     41022,
+     563
     ]
    },
    "languages": {
-    "Rust": 231618,
+    "Rust": 234945,
     "JavaScript": 175797,
-    "Shell": 59825,
+    "Shell": 90544,
     "HTML": 25374,
     "CSS": 5830,
-    "Makefile": 2627,
+    "Makefile": 2669,
     "Dockerfile": 1612
    }
   },
