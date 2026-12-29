@@ -60,17 +60,20 @@
    "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T03:37:47Z",
+   "pushed_at": "2026-12-29T05:31:12Z",
    "monthly": {
     "2026-12": [
-     112,
-     145952,
-     15854
+     129,
+     191712,
+     16325
     ]
    },
    "languages": {
-    "Rust": 1751294,
-    "Cuda": 137939
+    "Rust": 1867360,
+    "Cuda": 137939,
+    "Shell": 30576,
+    "Awk": 2676,
+    "jq": 925
    }
   },
   {
@@ -79,16 +82,16 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T13:02:46Z",
+   "pushed_at": "2026-12-29T04:16:31Z",
    "monthly": {
     "2026-12": [
-     96,
-     27818,
-     2871
+     101,
+     28959,
+     3014
     ]
    },
    "languages": {
-    "Rust": 401861,
+    "Rust": 437922,
     "JavaScript": 70104,
     "HTML": 13387,
     "CSS": 7871,
@@ -124,22 +127,22 @@
    "description": "Open-source 3D human anatomy atlas & dissection tool for Desktop, VR, and Mixed Reality (Meta Quest 3). Rust + WebXR (A-Frame/Three.js), TA2 (LA/EN/PL), clipping planes & 3D pin quizzes.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T00:57:13Z",
+   "pushed_at": "2026-12-29T05:49:40Z",
    "monthly": {
     "2026-12": [
-     46,
-     53241,
-     2871
+     104,
+     58965,
+     3450
     ]
    },
    "languages": {
-    "JavaScript": 952293,
-    "Rust": 258432,
-    "HTML": 40835,
-    "CSS": 34938,
-    "Python": 17211,
-    "Shell": 10203,
-    "Dockerfile": 2072
+    "JavaScript": 1050475,
+    "Rust": 339412,
+    "HTML": 41994,
+    "CSS": 35708,
+    "Python": 19956,
+    "Shell": 12455,
+    "Dockerfile": 2081
    }
   },
   {
@@ -500,9 +503,9 @@
    "description": "the runtime your coding agents live on",
    "fork": true,
    "archived": false,
-   "pushed_at": "2026-10-25T13:26:35Z",
+   "pushed_at": "2026-12-29T13:50:00Z",
    "upstream": "herdrdev/herdr",
-   "own_commits": false
+   "own_commits": true
   },
   {
    "name": "hipotures",
@@ -510,7 +513,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T12:26:02Z",
+   "pushed_at": "2026-12-28T15:13:44Z",
    "monthly": {
     "2026-11": [
      108,
@@ -518,9 +521,9 @@
      2267
     ],
     "2026-12": [
-     23,
-     972,
-     622
+     24,
+     1058,
+     710
     ]
    },
    "languages": {
@@ -533,7 +536,7 @@
    "description": "Turn Proxmox VE into a developer cloud: disposable-OS workspaces with persistent /home, automated AI coding agent setup, and declarative LXC services",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-22T18:11:05Z",
+   "pushed_at": "2026-12-29T00:01:59Z",
    "monthly": {
     "2026-09": [
      81,
@@ -551,20 +554,21 @@
      37809
     ],
     "2026-12": [
-     14,
-     1025,
-     208
+     21,
+     2204,
+     265
     ]
    },
    "languages": {
-    "Rust": 4452800,
-    "Python": 506531,
+    "Rust": 4483964,
+    "Python": 506544,
     "JavaScript": 166929,
     "Shell": 45450,
     "CSS": 30447,
     "HTML": 28535,
-    "Dockerfile": 11285,
-    "Go": 4537
+    "Dockerfile": 12323,
+    "Go": 4537,
+    "Makefile": 315
    }
   },
   {
@@ -916,7 +920,7 @@
    "description": "Computer-assisted results on open problems in mathematics.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T19:30:07Z",
+   "pushed_at": "2026-12-29T12:21:29Z",
    "monthly": {
     "2026-11": [
      167,
@@ -924,19 +928,19 @@
      94598
     ],
     "2026-12": [
-     9,
-     85981,
-     64
+     23,
+     160684,
+     2400
     ]
    },
    "languages": {
-    "Rust": 1617925,
-    "Lean": 1099969,
-    "Python": 565537,
-    "TeX": 307924,
+    "Rust": 3190839,
+    "Lean": 1462633,
+    "Python": 631408,
+    "TeX": 570136,
     "Cuda": 271278,
     "C++": 72125,
-    "Shell": 5430,
+    "Shell": 8401,
     "HTML": 679
    }
   },
@@ -1277,7 +1281,7 @@
    "description": "Research archive: pure & computational mathematics, and AI systems.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T19:09:30Z",
+   "pushed_at": "2026-12-28T22:38:23Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1290,14 +1294,14 @@
      30899
     ],
     "2026-12": [
-     540,
-     330572,
-     25764
+     548,
+     335216,
+     25881
     ]
    },
    "languages": {
-    "Python": 19410797,
-    "Rust": 3477429,
+    "Python": 19417212,
+    "Rust": 3504086,
     "C++": 2000161,
     "Shell": 794817,
     "Cuda": 461757,
@@ -1410,7 +1414,7 @@
    "description": "Collection of small personal utility scripts organized by category",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-12T20:13:32Z",
+   "pushed_at": "2026-12-28T19:02:03Z",
    "monthly": {
     "2025-11": [
      68,
@@ -1473,17 +1477,18 @@
      80727
     ],
     "2026-12": [
-     1,
-     5,
-     4
+     11,
+     3422,
+     605
     ]
    },
    "languages": {
     "Python": 694434,
-    "JavaScript": 160635,
+    "JavaScript": 231262,
     "Luau": 100522,
-    "Shell": 21187,
-    "CSS": 1036
+    "Shell": 21725,
+    "CSS": 6213,
+    "HTML": 3289
    }
   },
   {
@@ -1618,18 +1623,18 @@
    "description": "Computational, SAT/LRAT-certified, and algebraic lower bounds on structured matrix multiplication tensors",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T15:08:29Z",
+   "pushed_at": "2026-12-28T19:25:32Z",
    "monthly": {
     "2026-12": [
-     94,
-     645870,
-     564134
+     100,
+     658942,
+     566295
     ]
    },
    "languages": {
-    "Rust": 1344516,
-    "Python": 1220326,
-    "Lean": 454370,
+    "Rust": 1572043,
+    "Python": 1220488,
+    "Lean": 722379,
     "Julia": 270195,
     "TeX": 72588,
     "Shell": 19030
@@ -1887,17 +1892,17 @@
    "description": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T12:35:31Z",
+   "pushed_at": "2026-12-28T22:28:25Z",
    "monthly": {
     "2026-12": [
-     41,
-     41022,
-     563
+     42,
+     41037,
+     564
     ]
    },
    "languages": {
     "Rust": 234945,
-    "JavaScript": 175797,
+    "JavaScript": 176616,
     "Shell": 90544,
     "HTML": 25374,
     "CSS": 5830,
