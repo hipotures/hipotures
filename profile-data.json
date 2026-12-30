@@ -60,16 +60,16 @@
    "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T05:31:12Z",
+   "pushed_at": "2026-12-29T17:51:12Z",
    "monthly": {
     "2026-12": [
-     129,
-     191712,
-     16325
+     130,
+     192058,
+     16491
     ]
    },
    "languages": {
-    "Rust": 1867360,
+    "Rust": 1877089,
     "Cuda": 137939,
     "Shell": 30576,
     "Awk": 2676,
@@ -82,17 +82,17 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T04:16:31Z",
+   "pushed_at": "2026-12-29T21:46:35Z",
    "monthly": {
     "2026-12": [
-     101,
-     28959,
-     3014
+     103,
+     29036,
+     3035
     ]
    },
    "languages": {
-    "Rust": 437922,
-    "JavaScript": 70104,
+    "Rust": 438271,
+    "JavaScript": 72311,
     "HTML": 13387,
     "CSS": 7871,
     "Python": 4496,
@@ -503,7 +503,7 @@
    "description": "the runtime your coding agents live on",
    "fork": true,
    "archived": false,
-   "pushed_at": "2026-12-29T13:50:00Z",
+   "pushed_at": "2026-12-29T17:43:37Z",
    "upstream": "herdrdev/herdr",
    "own_commits": true
   },
@@ -513,7 +513,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T15:13:44Z",
+   "pushed_at": "2026-12-29T14:19:18Z",
    "monthly": {
     "2026-11": [
      108,
@@ -521,9 +521,9 @@
      2267
     ],
     "2026-12": [
-     24,
-     1058,
-     710
+     25,
+     1146,
+     792
     ]
    },
    "languages": {
@@ -920,7 +920,7 @@
    "description": "Computer-assisted results on open problems in mathematics.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T12:21:29Z",
+   "pushed_at": "2026-12-30T12:34:27Z",
    "monthly": {
     "2026-11": [
      167,
@@ -928,18 +928,18 @@
      94598
     ],
     "2026-12": [
-     23,
-     160684,
-     2400
+     27,
+     214585,
+     2469
     ]
    },
    "languages": {
     "Rust": 3190839,
     "Lean": 1462633,
-    "Python": 631408,
-    "TeX": 570136,
+    "Python": 924212,
+    "TeX": 720912,
     "Cuda": 271278,
-    "C++": 72125,
+    "C++": 80715,
     "Shell": 8401,
     "HTML": 679
    }
@@ -950,7 +950,7 @@
    "description": "Interactive figures for the results in conjectures: bilinear matrix and octonion schemes checked in the browser, a traced flip-graph search, and Erdős–Gyárfás graphs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T19:11:58Z",
+   "pushed_at": "2026-12-29T18:01:31Z",
    "monthly": {
     "2026-11": [
      20,
@@ -958,15 +958,15 @@
      13194
     ],
     "2026-12": [
-     87,
-     22872,
-     26028
+     91,
+     222722,
+     26232
     ]
    },
    "languages": {
-    "JavaScript": 132939,
-    "HTML": 129218,
-    "CSS": 25574,
+    "JavaScript": 160626,
+    "HTML": 130328,
+    "CSS": 27141,
     "Shell": 3146
    }
   },
@@ -1281,7 +1281,7 @@
    "description": "Research archive: pure & computational mathematics, and AI systems.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T22:38:23Z",
+   "pushed_at": "2026-12-29T17:51:37Z",
    "monthly": {
     "2026-10": [
      130,
@@ -1294,13 +1294,13 @@
      30899
     ],
     "2026-12": [
-     548,
-     335216,
-     25881
+     549,
+     335544,
+     55498
     ]
    },
    "languages": {
-    "Python": 19417212,
+    "Python": 19392514,
     "Rust": 3504086,
     "C++": 2000161,
     "Shell": 794817,
