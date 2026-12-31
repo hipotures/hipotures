@@ -55,23 +55,35 @@
    }
   },
   {
+   "name": "a7iii-mods-private",
+   "html_url": "https://github.com/hipotures/a7iii-mods-private",
+   "description": "Private: A7 III fw 4.04 RAM-only MODS pack (MLV2)",
+   "fork": true,
+   "archived": false,
+   "pushed_at": "2026-12-30T08:08:24Z",
+   "upstream": "abetllacer/a7iii-mods-private",
+   "own_commits": false
+  },
+  {
    "name": "adaptive-tensor-search",
    "html_url": "https://github.com/hipotures/adaptive-tensor-search",
    "description": "Experimental Rust/CUDA framework for adaptive, learning-driven tensor rank search, evolutionary operator selection, and population-based optimization",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T17:51:12Z",
+   "pushed_at": "2026-12-31T13:09:16Z",
    "monthly": {
     "2026-12": [
-     130,
-     192058,
-     16491
+     233,
+     238382,
+     19141
     ]
    },
    "languages": {
-    "Rust": 1877089,
-    "Cuda": 137939,
-    "Shell": 30576,
+    "Rust": 2947289,
+    "Cuda": 221725,
+    "JavaScript": 66019,
+    "Shell": 51263,
+    "C++": 7864,
     "Awk": 2676,
     "jq": 925
    }
@@ -513,7 +525,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T14:19:18Z",
+   "pushed_at": "2026-12-30T13:29:23Z",
    "monthly": {
     "2026-11": [
      108,
@@ -521,9 +533,9 @@
      2267
     ],
     "2026-12": [
-     25,
-     1146,
-     792
+     26,
+     1186,
+     832
     ]
    },
    "languages": {
@@ -934,10 +946,10 @@
     ]
    },
    "languages": {
+    "Lean": 3781708,
     "Rust": 3190839,
-    "Lean": 1462633,
-    "Python": 924212,
-    "TeX": 720912,
+    "Python": 928060,
+    "TeX": 724618,
     "Cuda": 271278,
     "C++": 80715,
     "Shell": 8401,
@@ -1161,16 +1173,16 @@
    "description": "Pure-Rust CDCL SAT solver featuring parallel portfolio search, inprocessing (BVE, congruence, transitive reduction, SAT-sweeping), XOR Gaussian elimination, dynamic symmetry breaking, and externally verifiable LRAT proofs.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-27T23:07:00Z",
+   "pushed_at": "2026-12-31T13:09:06Z",
    "monthly": {
     "2026-12": [
-     43,
-     94974,
-     2671
+     96,
+     106466,
+     3233
     ]
    },
    "languages": {
-    "Rust": 1119747
+    "Rust": 1334948
    }
   },
   {
