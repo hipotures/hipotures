@@ -79,10 +79,10 @@
     ]
    },
    "languages": {
-    "Rust": 2947289,
+    "Rust": 3022553,
     "Cuda": 221725,
-    "JavaScript": 66019,
-    "Shell": 51263,
+    "JavaScript": 66740,
+    "Shell": 61420,
     "C++": 7864,
     "Awk": 2676,
     "jq": 925
@@ -94,23 +94,23 @@
    "description": "Rust-based supervisor for scientific workloads on Linux: sandboxed CPU/GPU runs, multi-node coordination, and event-driven wakeups for AI coding agent",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T21:46:35Z",
+   "pushed_at": "2027-01-01T00:42:57Z",
    "monthly": {
     "2026-12": [
-     103,
-     29036,
-     3035
+     105,
+     32852,
+     3281
     ]
    },
    "languages": {
-    "Rust": 438271,
+    "Rust": 528889,
     "JavaScript": 72311,
+    "Python": 18070,
     "HTML": 13387,
     "CSS": 7871,
-    "Python": 4496,
     "Shell": 3306,
     "Dockerfile": 491,
-    "Makefile": 309
+    "Makefile": 403
    }
   },
   {
@@ -139,21 +139,21 @@
    "description": "Open-source 3D human anatomy atlas & dissection tool for Desktop, VR, and Mixed Reality (Meta Quest 3). Rust + WebXR (A-Frame/Three.js), TA2 (LA/EN/PL), clipping planes & 3D pin quizzes.",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-29T05:49:40Z",
+   "pushed_at": "2027-01-01T00:24:56Z",
    "monthly": {
     "2026-12": [
-     104,
-     58965,
-     3450
+     153,
+     64721,
+     4234
     ]
    },
    "languages": {
-    "JavaScript": 1050475,
-    "Rust": 339412,
-    "HTML": 41994,
-    "CSS": 35708,
+    "JavaScript": 1103718,
+    "Rust": 457441,
+    "HTML": 42633,
+    "CSS": 36074,
     "Python": 19956,
-    "Shell": 12455,
+    "Shell": 13697,
     "Dockerfile": 2081
    }
   },
@@ -525,7 +525,7 @@
    "description": "GitHub profile README",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-30T13:29:23Z",
+   "pushed_at": "2026-12-31T13:44:22Z",
    "monthly": {
     "2026-11": [
      108,
@@ -533,9 +533,9 @@
      2267
     ],
     "2026-12": [
-     26,
-     1186,
-     832
+     27,
+     1222,
+     856
     ]
    },
    "languages": {
@@ -1182,7 +1182,7 @@
     ]
    },
    "languages": {
-    "Rust": 1334948
+    "Rust": 1481302
    }
   },
   {
@@ -1249,7 +1249,7 @@
    "fork": true,
    "archived": false,
    "pushed_at": "2026-10-20T19:13:01Z",
-   "upstream": "mw00/project-maya",
+   "upstream": "mw00/MayaEngine",
    "own_commits": false
   },
   {
@@ -1603,6 +1603,25 @@
    }
   },
   {
+   "name": "sudriter",
+   "html_url": "https://github.com/hipotures/sudriter",
+   "description": "Subspace-Driven Tensor Reduction",
+   "fork": false,
+   "archived": false,
+   "pushed_at": "2027-01-01T11:44:21Z",
+   "monthly": {
+    "2026-12": [
+     50,
+     37639,
+     3868
+    ]
+   },
+   "languages": {
+    "Rust": 1049642,
+    "Lean": 67443
+   }
+  },
+  {
    "name": "tenerix",
    "html_url": "https://github.com/hipotures/tenerix",
    "description": "Alpine Linux and hardware investigation for the NETGEAR ReadyNAS RN426, replacing its end-of-life factory software.",
@@ -1904,19 +1923,19 @@
    "description": "Experiment telemetry and data visualization platform being extracted from Machina Visualis: measurement collection, live dashboards, and experimental data archives",
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-28T22:28:25Z",
+   "pushed_at": "2027-01-01T00:56:03Z",
    "monthly": {
     "2026-12": [
-     42,
-     41037,
-     564
+     50,
+     44088,
+     1251
     ]
    },
    "languages": {
-    "Rust": 234945,
-    "JavaScript": 176616,
-    "Shell": 90544,
-    "HTML": 25374,
+    "Rust": 271499,
+    "JavaScript": 215101,
+    "Shell": 104802,
+    "HTML": 32196,
     "CSS": 5830,
     "Makefile": 2669,
     "Dockerfile": 1612
